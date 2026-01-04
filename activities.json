@@ -1,0 +1,1101 @@
+{
+  "indoor": [
+    {
+      "title": "Read a book",
+      "desc": "Relax with a good story.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Do yoga",
+      "desc": "Stretch and improve flexibility.",
+      "time_of_day": ["morning", "afternoon", "evening"]
+    },
+    {
+      "title": "Cook a new recipe",
+      "desc": "Experiment in the kitchen.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Watch a documentary",
+      "desc": "Learn something new.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Play board games",
+      "desc": "Fun with family or friends.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Do a puzzle",
+      "desc": "Challenge your mind.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Paint or draw",
+      "desc": "Express your creativity.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Write a short story",
+      "desc": "Unleash your imagination.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Listen to music",
+      "desc": "Relax with your favorite tunes.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Organize your closet",
+      "desc": "Declutter and refresh.",
+      "time_of_day": ["morning", "afternoon"]
+    },
+    {
+      "title": "Learn a language",
+      "desc": "Boost your communication skills.",
+      "time_of_day": ["morning", "afternoon"]
+    },
+    {
+      "title": "Practice meditation",
+      "desc": "Improve focus and calm.",
+      "time_of_day": ["morning", "afternoon", "evening"]
+    },
+    {
+      "title": "Try indoor gardening",
+      "desc": "Green up your space.",
+      "time_of_day": ["morning", "afternoon"]
+    },
+    {
+      "title": "Dance to music",
+      "desc": "Get moving indoors.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Watch a movie",
+      "desc": "Enjoy a film from your couch.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Try calligraphy",
+      "desc": "Practice artistic writing.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Make a vision board",
+      "desc": "Plan your goals visually.",
+      "time_of_day": ["morning", "afternoon"]
+    },
+    {
+      "title": "Learn origami",
+      "desc": "Fold fun paper shapes.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Play a musical instrument",
+      "desc": "Practice or learn something new.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Journal your thoughts",
+      "desc": "Reflect on your day.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Do home workouts",
+      "desc": "Stay fit indoors.",
+      "time_of_day": ["morning", "afternoon", "evening"]
+    },
+    {
+      "title": "Plan your week",
+      "desc": "Organize your schedule.",
+      "time_of_day": ["morning", "afternoon"]
+    },
+    {
+      "title": "Bake cookies",
+      "desc": "Treat yourself to something sweet.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Start a DIY project",
+      "desc": "Be crafty and hands-on.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Organize your files",
+      "desc": "Clean up your digital space.",
+      "time_of_day": ["morning", "afternoon"]
+    },
+    {
+      "title": "Do a virtual tour",
+      "desc": "Visit museums online.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Practice mindfulness",
+      "desc": "Be present and aware.",
+      "time_of_day": ["morning", "afternoon", "evening"]
+    },
+    {
+      "title": "Learn to knit",
+      "desc": "Make something warm and cozy.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Clean your room",
+      "desc": "Make your space tidy.",
+      "time_of_day": ["morning", "afternoon"]
+    },
+    {
+      "title": "Edit photos",
+      "desc": "Work on your photography skills.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Play video games",
+      "desc": "Enjoy interactive fun.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Do a face mask",
+      "desc": "Pamper your skin.",
+      "time_of_day": ["evening", "night"]
+    },
+    {
+      "title": "Make homemade candles",
+      "desc": "Add a cozy touch to your space.",
+      "time_of_day": ["evening", "night"]
+    },
+    {
+      "title": "Learn coding",
+      "desc": "Build apps or websites.",
+      "time_of_day": ["morning", "afternoon"]
+    },
+    {
+      "title": "Build a LEGO model",
+      "desc": "Create something awesome.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Make a scrapbook",
+      "desc": "Preserve your memories.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Try indoor photography",
+      "desc": "Practice creative shots.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Host a virtual game night",
+      "desc": "Play games with friends online.",
+      "time_of_day": ["evening", "night"]
+    },
+    {
+      "title": "Do indoor stretching",
+      "desc": "Relieve tension in muscles.",
+      "time_of_day": ["morning", "afternoon", "evening"]
+    },
+    {
+      "title": "Try new hairstyles",
+      "desc": "Experiment with your look.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Take an online course",
+      "desc": "Expand your knowledge.",
+      "time_of_day": ["morning", "afternoon"]
+    },
+    {
+      "title": "Do indoor cardio",
+      "desc": "Get your heart pumping.",
+      "time_of_day": ["morning", "afternoon", "evening"]
+    },
+    {
+      "title": "Decorate your space",
+      "desc": "Change things up.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Make a photo collage",
+      "desc": "Display your memories.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Read poetry",
+      "desc": "Enjoy creative writing.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Try embroidery",
+      "desc": "Decorate fabric beautifully.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Create a playlist",
+      "desc": "Curate your favorite music.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Do a digital detox",
+      "desc": "Unplug and relax.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Make paper crafts",
+      "desc": "Get creative with scissors and glue.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Watch stand-up comedy",
+      "desc": "Laugh and feel good.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Clean out your inbox",
+      "desc": "Stay organized online.",
+      "time_of_day": ["morning", "afternoon"]
+    },
+    {
+      "title": "Try makeup tutorials",
+      "desc": "Learn new beauty tips.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Make DIY jewelry",
+      "desc": "Wear your creations.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Create a blog",
+      "desc": "Share your thoughts online.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Organize a bookshelf",
+      "desc": "Tidy up and sort.",
+      "time_of_day": ["morning", "afternoon"]
+    },
+    {
+      "title": "Rearrange your furniture",
+      "desc": "Freshen up your room.",
+      "time_of_day": ["afternoon"]
+    },
+    {
+      "title": "Play chess",
+      "desc": "Challenge your strategy skills.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Practice public speaking",
+      "desc": "Improve communication.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Make a bucket list",
+      "desc": "Plan future adventures.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Explore podcasts",
+      "desc": "Listen and learn.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Learn to juggle",
+      "desc": "Train coordination.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Try voice acting",
+      "desc": "Experiment with character voices.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Build a model kit",
+      "desc": "Construct something cool.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Do chair workouts",
+      "desc": "Exercise with limited space.",
+      "time_of_day": ["morning", "afternoon", "evening"]
+    },
+    {
+      "title": "Try soap making",
+      "desc": "Craft custom soaps.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Build a birdhouse",
+      "desc": "Help local birds.",
+      "time_of_day": ["afternoon"]
+    },
+    {
+      "title": "Learn magic tricks",
+      "desc": "Amaze friends and family.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Practice sign language",
+      "desc": "Learn a visual language.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Try speedcubing",
+      "desc": "Solve puzzles quickly.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Do indoor scavenger hunts",
+      "desc": "Fun with family.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Start a bullet journal",
+      "desc": "Track tasks creatively.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Watch classic films",
+      "desc": "Explore cinematic history.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Try tea blending",
+      "desc": "Mix your own flavors.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Design a card game",
+      "desc": "Invent something fun.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Learn about constellations",
+      "desc": "Study the stars.",
+      "time_of_day": ["evening", "night"],
+      "note": "Visibility highly unlikely with heavy thunderstorms."
+    },
+    {
+      "title": "Memorize a poem",
+      "desc": "Improve your memory.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Make origami decorations",
+      "desc": "Brighten up your space.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Explore family genealogy",
+      "desc": "Learn about your heritage.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Record a podcast",
+      "desc": "Share your voice.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Learn calligraphy",
+      "desc": "Master elegant handwriting.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Try indoor shadow puppets",
+      "desc": "Fun for kids and adults.",
+      "time_of_day": ["evening", "night"]
+    },
+    {
+      "title": "Make a stop-motion video",
+      "desc": "Bring objects to life.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Try coding a game",
+      "desc": "Mix fun and logic.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Study a new topic",
+      "desc": "Pick a subject and explore.",
+      "time_of_day": ["morning", "afternoon"]
+    },
+    {
+      "title": "Write poetry",
+      "desc": "Express feelings creatively.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Host a movie marathon",
+      "desc": "Watch back-to-back hits.",
+      "time_of_day": ["afternoon", "evening", "night"]
+    },
+    {
+      "title": "Try slow cooking",
+      "desc": "Delicious meals with patience.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Create paper mâché art",
+      "desc": "Craft something 3D.",
+      "time_of_day": ["afternoon", "evening"]
+    },
+    {
+      "title": "Do indoor relay races",
+      "desc": "Fun for the whole family.",
+      "time_of_day": ["afternoon", "evening"]
+    }
+  ],
+
+  "outdoor":[
+  {
+    "title": "Hiking",
+    "desc": "Explore nature trails and scenic routes.",
+    "time_of_day": ["morning", "afternoon"],
+    "location_type": ["mountain", "forest", "countryside / rural"]
+  },
+  {
+    "title": "Biking/Cycling",
+    "desc": "Ride a bicycle for leisure or exercise.",
+    "time_of_day": ["morning", "afternoon", "evening"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Walking",
+    "desc": "Take a stroll in a park, neighborhood, or along a beach/promenade.",
+    "time_of_day": ["morning", "afternoon", "evening"],
+    "location_type": ["urban / city", "beach", "countryside / rural"]
+  },
+  {
+    "title": "Running/Jogging",
+    "desc": "Go for a run in a park or on a track.",
+    "time_of_day": ["morning", "evening"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Picnic",
+    "desc": "Enjoy a meal outdoors in a park or scenic spot.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["urban / city", "countryside / rural", "beach"]
+  },
+  {
+    "title": "Gardening",
+    "desc": "Tend to plants, flowers, or vegetables in your garden.",
+    "time_of_day": ["morning", "afternoon"],
+    "location_type": ["countryside / rural", "urban / city"]
+  },
+  {
+    "title": "Swimming (Pool/Beach/Lake)",
+    "desc": "Take a refreshing dip.",
+    "time_of_day": ["morning", "afternoon"],
+    "location_type": ["beach", "countryside / rural", "urban / city"]
+  },
+  {
+    "title": "Birdwatching",
+    "desc": "Observe and identify various bird species in their natural habitat.",
+    "time_of_day": ["morning", "evening"],
+    "location_type": ["forest", "countryside / rural", "mountain"]
+  },
+  {
+    "title": "Camping",
+    "desc": "Spend a night or more in a tent outdoors.",
+    "time_of_day": ["evening", "night"],
+    "location_type": ["forest", "mountain", "countryside / rural"]
+  },
+  {
+    "title": "Stargazing",
+    "desc": "Observe constellations and celestial bodies.",
+    "time_of_day": ["night"],
+    "location_type": ["mountain", "desert", "forest", "countryside / rural"]
+  },
+  {
+    "title": "Photography (Outdoor)",
+    "desc": "Capture scenic landscapes, wildlife, or urban shots.",
+    "time_of_day": ["morning", "afternoon", "evening", "night"],
+    "location_type": ["urban / city", "mountain", "beach", "desert", "forest", "countryside / rural"]
+  },
+  {
+    "title": "Frisbee/Ultimate Frisbee",
+    "desc": "Play catch or a team game with a frisbee.",
+    "time_of_day": ["afternoon", "evening"],
+    "location_type": ["urban / city", "beach", "countryside / rural"]
+  },
+  {
+    "title": "Badminton",
+    "desc": "Play a game of badminton outdoors.",
+    "time_of_day": ["afternoon", "evening"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Cricket/Soccer/Football/Basketball",
+    "desc": "Play various team sports.",
+    "time_of_day": ["afternoon", "evening"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Yoga/Pilates (Outdoor)",
+    "desc": "Practice mindfulness and flexibility in an outdoor setting.",
+    "time_of_day": ["morning", "evening"],
+    "location_type": ["urban / city", "beach", "countryside / rural"]
+  },
+  {
+    "title": "Kayaking",
+    "desc": "Paddle a small boat on a lake, river, or sea.",
+    "time_of_day": ["morning", "afternoon"],
+    "location_type": ["mountain", "beach", "countryside / rural"]
+  },
+  {
+    "title": "Canoeing",
+    "desc": "Row a canoe on calm waters.",
+    "time_of_day": ["morning", "afternoon"],
+    "location_type": ["mountain", "countryside / rural"]
+  },
+  {
+    "title": "Paddleboarding (SUP)",
+    "desc": "Stand or kneel on a board and paddle across water.",
+    "time_of_day": ["morning", "afternoon"],
+    "location_type": ["beach", "countryside / rural"]
+  },
+  {
+    "title": "Fishing/Angling",
+    "desc": "Catch fish in a lake, river, or ocean.",
+    "time_of_day": ["morning", "afternoon", "evening"],
+    "location_type": ["beach", "countryside / rural", "mountain"]
+  },
+  {
+    "title": "Rock Climbing",
+    "desc": "Ascend natural rock formations.",
+    "time_of_day": ["morning", "afternoon"],
+    "location_type": ["mountain"]
+  },
+  {
+    "title": "Bouldering",
+    "desc": "Climb shorter rock formations without ropes.",
+    "time_of_day": ["morning", "afternoon"],
+    "location_type": ["mountain", "countryside / rural"]
+  },
+  {
+    "title": "Tree Climbing",
+    "desc": "Climb a tree for fun or exercise.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["forest", "countryside / rural", "urban / city"]
+  },
+  {
+    "title": "Skateboarding",
+    "desc": "Ride a skateboard in designated areas or parks.",
+    "time_of_day": ["afternoon", "evening"],
+    "location_type": ["urban / city"]
+  },
+  {
+    "title": "Rollerblading/Inline Skating",
+    "desc": "Skate on wheels along pavements or paths.",
+    "time_of_day": ["afternoon", "evening"],
+    "location_type": ["urban / city"]
+  },
+  {
+    "title": "Scootering",
+    "desc": "Ride a kick scooter or electric scooter.",
+    "time_of_day": ["afternoon", "evening"],
+    "location_type": ["urban / city"]
+  },
+  {
+    "title": "Kite Flying",
+    "desc": "Fly a kite in an open field or beach.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["countryside / rural", "beach"]
+  },
+  {
+    "title": "Geocaching",
+    "desc": "Go on a treasure hunt using GPS coordinates.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["urban / city", "forest", "countryside / rural"]
+  },
+  {
+    "title": "Nature Scavenger Hunt",
+    "desc": "Search for natural items in a park or forest.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["forest", "countryside / rural"]
+  },
+  {
+    "title": "Outdoor Games (Tag, Hide-and-Seek)",
+    "desc": "Play classic games with friends or family.",
+    "time_of_day": ["afternoon", "evening"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Sidewalk Chalk Art",
+    "desc": "Create drawings on pavements or driveways.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["urban / city"]
+  },
+  {
+    "title": "Bubble Blowing",
+    "desc": "Blow bubbles for fun, especially with kids.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Hopscotch",
+    "desc": "Play the classic jumping game.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["urban / city"]
+  },
+  {
+    "title": "Outdoor Obstacle Course",
+    "desc": "Set up or navigate a course with various challenges.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["countryside / rural", "urban / city"]
+  },
+  {
+    "title": "Horseback Riding",
+    "desc": "Ride horses in trails or open areas.",
+    "time_of_day": ["morning", "afternoon"],
+    "location_type": ["countryside / rural", "mountain", "forest"]
+  },
+  {
+    "title": "Golf/Mini Golf",
+    "desc": "Play a round of golf or miniature golf.",
+    "time_of_day": ["morning", "afternoon"],
+    "location_type": ["countryside / rural", "urban / city"]
+  },
+  {
+    "title": "Tennis",
+    "desc": "Play a game of tennis on an outdoor court.",
+    "time_of_day": ["morning", "evening"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Volleyball (Beach/Grass)",
+    "desc": "Play a game of volleyball outdoors.",
+    "time_of_day": ["afternoon", "evening"],
+    "location_type": ["beach", "urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Archery",
+    "desc": "Practice shooting arrows at a target.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["countryside / rural", "forest"]
+  },
+  {
+    "title": "Disc Golf",
+    "desc": "Play golf using frisbees.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["countryside / rural", "urban / city"]
+  },
+  {
+    "title": "Orienteering",
+    "desc": "Navigate through terrain using a map and compass.",
+    "time_of_day": ["morning", "afternoon"],
+    "location_type": ["forest", "mountain", "countryside / rural"]
+  },
+  {
+    "title": "Caving/Spelunking",
+    "desc": "Explore natural cave systems.",
+    "time_of_day": ["morning", "afternoon"],
+    "location_type": ["mountain", "countryside / rural"]
+  },
+  {
+    "title": "Zip-lining",
+    "desc": "Glide down a cable suspended between two points.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["forest", "mountain", "countryside / rural"]
+  },
+  {
+    "title": "Rafting (Whitewater)",
+    "desc": "Navigate river rapids in an inflatable raft.",
+    "time_of_day": ["morning", "afternoon"],
+    "location_type": ["mountain", "countryside / rural"]
+  },
+  {
+    "title": "Jet Skiing",
+    "desc": "Ride a motorized personal watercraft.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["beach"]
+  },
+  {
+    "title": "Snorkeling",
+    "desc": "Swim near the surface of water with a mask and snorkel to view underwater life.",
+    "time_of_day": ["morning", "afternoon"],
+    "location_type": ["beach"]
+  },
+  {
+    "title": "Scuba Diving",
+    "desc": "Explore underwater using specialized breathing equipment.",
+    "time_of_day": ["morning", "afternoon"],
+    "location_type": ["beach"]
+  },
+  {
+    "title": "Sailing",
+    "desc": "Travel across water in a boat with sails.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["beach", "countryside / rural"]
+  },
+  {
+    "title": "Boating (motorized/non-motorized)",
+    "desc": "Go out on a boat for pleasure or fishing.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["beach", "countryside / rural"]
+  },
+  {
+    "title": "Beachcombing",
+    "desc": "Search for shells, driftwood, or other interesting items on a beach.",
+    "time_of_day": ["morning", "afternoon"],
+    "location_type": ["beach"]
+  },
+  {
+    "title": "Sandcastle Building",
+    "desc": "Construct sand sculptures on the beach.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["beach"]
+  },
+  {
+    "title": "Outdoor Fitness/Gym",
+    "desc": "Work out in an outdoor gym or open space.",
+    "time_of_day": ["morning", "evening"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Slacklining",
+    "desc": "Walk or balance on a tensioned webbing line.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Parkour/Freerunning",
+    "desc": "Navigate urban environments using athletic movements.",
+    "time_of_day": ["afternoon", "evening"],
+    "location_type": ["urban / city"]
+  },
+  {
+    "title": "Outdoor Chess/Checkers",
+    "desc": "Play board games on large outdoor sets.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["urban / city"]
+  },
+  {
+    "title": "Street Art Tour",
+    "desc": "Explore murals and graffiti in urban areas.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["urban / city"]
+  },
+  {
+    "title": "Visiting a Farmer's Market",
+    "desc": "Shop for local produce and goods outdoors.",
+    "time_of_day": ["morning", "afternoon"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Outdoor Concert/Festival",
+    "desc": "Attend live music or cultural events outdoors.",
+    "time_of_day": ["evening", "night"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Outdoor Movie Night",
+    "desc": "Watch a movie under the stars.",
+    "time_of_day": ["night"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Bonfire/Campfire",
+    "desc": "Gather around a fire outdoors for warmth and company.",
+    "time_of_day": ["evening", "night"],
+    "location_type": ["countryside / rural", "beach", "forest"]
+  },
+  {
+    "title": "BBQ/Grilling",
+    "desc": "Cook food outdoors on a grill.",
+    "time_of_day": ["afternoon", "evening"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Outdoor Volunteering",
+    "desc": "Participate in community cleanup or gardening projects.",
+    "time_of_day": ["morning", "afternoon"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Car Washing",
+    "desc": "Wash your car outdoors.",
+    "time_of_day": ["morning", "afternoon"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Washing/Cleaning Outdoor Spaces",
+    "desc": "Clean patios, decks, or driveways.",
+    "time_of_day": ["morning", "afternoon"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Reading outdoors",
+    "desc": "Enjoy a book in a park or backyard.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["urban / city", "countryside / rural", "beach", "forest", "mountain"]
+  },
+  {
+    "title": "Writing/Journaling outdoors",
+    "desc": "Find inspiration and write in an outdoor setting.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["urban / city", "countryside / rural", "beach", "forest", "mountain"]
+  },
+  {
+    "title": "Outdoor Art Creation",
+    "desc": "Paint, draw, or sculpt outdoors.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["urban / city", "countryside / rural", "beach", "forest", "mountain"]
+  },
+  {
+    "title": "Cloud Gazing",
+    "desc": "Lie down and observe cloud formations.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["urban / city", "countryside / rural", "beach", "desert", "forest", "mountain"]
+  },
+  {
+    "title": "Nature Journaling",
+    "desc": "Record observations about plants, animals, and landscapes.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["forest", "countryside / rural", "mountain"]
+  },
+  {
+    "title": "Plein Air Painting",
+    "desc": "Paint landscapes directly outdoors.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["countryside / rural", "mountain", "forest", "beach", "urban / city"]
+  },
+  {
+    "title": "Visit a Zoo/Wildlife Sanctuary",
+    "desc": "Observe animals in an outdoor setting.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Visit a Botanical Garden",
+    "desc": "Explore diverse plant collections outdoors.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Visit a Farm",
+    "desc": "Experience farm life and interact with animals.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["countryside / rural"]
+  },
+  {
+    "title": "Go Berry Picking",
+    "desc": "Harvest fresh berries from a farm or wild.",
+    "time_of_day": ["morning", "afternoon"],
+    "location_type": ["countryside / rural", "forest"]
+  },
+  {
+    "title": "Mushroom Hunting",
+    "desc": "Forage for edible mushrooms (with expert guidance).",
+    "time_of_day": ["morning", "afternoon"],
+    "location_type": ["forest", "countryside / rural"]
+  },
+  {
+    "title": "Visit a Vineyard/Winery",
+    "desc": "Tour vineyards and enjoy wine tastings.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["countryside / rural"]
+  },
+  {
+    "title": "Go for a Scenic Drive/Motorcycle Ride",
+    "desc": "Enjoy views from a vehicle.",
+    "time_of_day": ["afternoon", "evening"],
+    "location_type": ["mountain", "countryside / rural", "desert", "urban / city"]
+  },
+  {
+    "title": "Off-roading/ATV Riding",
+    "desc": "Drive all-terrain vehicles on rough terrain.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["desert", "mountain", "forest", "countryside / rural"]
+  },
+  {
+    "title": "Hot Air Ballooning",
+    "desc": "Float over landscapes in a hot air balloon.",
+    "time_of_day": ["morning", "evening"],
+    "location_type": ["countryside / rural", "desert", "mountain"]
+  },
+  {
+    "title": "Paragliding",
+    "desc": "Launch from a height and glide with a parachute-like canopy.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["mountain", "countryside / rural"]
+  },
+  {
+    "title": "Skydiving",
+    "desc": "Jump from an aircraft with a parachute.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["countryside / rural"]
+  },
+  {
+    "title": "Bungee Jumping",
+    "desc": "Jump from a tall structure while attached to an elastic cord.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["mountain", "urban / city"]
+  },
+  {
+    "title": "Hang Gliding",
+    "desc": "Soar through the air on a non-motorized aircraft.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["mountain", "countryside / rural"]
+  },
+  {
+    "title": "Paintball/Airsoft",
+    "desc": "Play tactical games with projectile markers.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["forest", "countryside / rural", "urban / city"]
+  },
+  {
+    "title": "Laser Tag (Outdoor)",
+    "desc": "Play a game of laser tag in an outdoor arena.",
+    "time_of_day": ["afternoon", "evening"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Go-Karting (Outdoor Track)",
+    "desc": "Race go-karts on an outdoor circuit.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Outdoor Escape Room",
+    "desc": "Solve puzzles in an outdoor setting.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Visit an Amusement/Theme Park",
+    "desc": "Enjoy rides and attractions outdoors.",
+    "time_of_day": ["afternoon", "evening"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Visit a Water Park",
+    "desc": "Enjoy water slides and pools outdoors.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Go to a Sporting Event",
+    "desc": "Watch a live sports match outdoors.",
+    "time_of_day": ["afternoon", "evening"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Attend an Outdoor Concert/Performance",
+    "desc": "Enjoy live entertainment in an open-air venue.",
+    "time_of_day": ["evening", "night"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Visit a Sculpture Park",
+    "desc": "View outdoor art installations.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Explore a Historic Site/Ruins",
+    "desc": "Wander through outdoor historical locations.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["urban / city", "countryside / rural", "desert", "mountain", "forest"]
+  },
+  {
+    "title": "Visit a Lighthouse",
+    "desc": "Enjoy coastal views from a lighthouse.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["beach", "countryside / rural"]
+  },
+  {
+    "title": "Take a Ferry Ride",
+    "desc": "Enjoy views from the water on a ferry.",
+    "time_of_day": ["afternoon", "evening"],
+    "location_type": ["urban / city", "countryside / rural", "beach"]
+  },
+  {
+    "title": "Go on a Boat Cruise",
+    "desc": "Relax and enjoy views from a boat on a river, lake, or sea.",
+    "time_of_day": ["afternoon", "evening"],
+    "location_type": ["beach", "countryside / rural", "urban / city"]
+  },
+  {
+    "title": "Train Spotting",
+    "desc": "Watch trains pass by from an outdoor vantage point.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Plane Spotting",
+    "desc": "Observe airplanes taking off and landing at an airport.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["urban / city", "countryside / rural"]
+  },
+  {
+    "title": "Outdoor Sketching/Drawing",
+    "desc": "Capture scenes or objects in your sketchbook outdoors.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["urban / city", "countryside / rural", "beach", "forest", "mountain", "desert"]
+  },
+  {
+    "title": "Cloud Photography",
+    "desc": "Capture interesting cloud formations.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["urban / city", "countryside / rural", "beach", "desert", "forest", "mountain"]
+  },
+  {
+    "title": "Star Photography",
+    "desc": "Capture night skies and constellations.",
+    "time_of_day": ["night"],
+    "location_type": ["mountain", "desert", "forest", "countryside / rural"]
+  },
+  {
+    "title": "Visit a Waterfall",
+    "desc": "Enjoy the beauty of natural waterfalls.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["mountain", "forest", "countryside / rural"]
+  },
+  {
+    "title": "Explore Caves (non-spelunking)",
+    "desc": "Visit easily accessible caves.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["mountain", "countryside / rural"]
+  },
+  {
+    "title": "Go on a Quad Bike Ride",
+    "desc": "Ride a four-wheeled off-road vehicle.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["desert", "countryside / rural", "forest", "mountain"]
+  },
+  {
+    "title": "Try Tubing (river/lake)",
+    "desc": "Float down a river or on a lake in an inflatable tube.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["countryside / rural", "mountain"]
+  },
+  {
+    "title": "Go White Water Tubing",
+    "desc": "Experience rapids in an inflatable tube.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["mountain", "countryside / rural"]
+  },
+  {
+    "title": "Go Cliff Jumping",
+    "desc": "Jump from a cliff into a body of water (only with extreme caution and in designated safe areas).",
+    "time_of_day": ["afternoon"],
+    "location_type": ["beach", "mountain", "countryside / rural"]
+  },
+  {
+    "title": "Build a Sand Sculpture (complex)",
+    "desc": "Create intricate designs with sand.",
+    "time_of_day": ["afternoon"],
+    "location_type": ["beach"]
+  },
+  {
+    "title": "Host an Outdoor Party/Gathering",
+    "desc": "Socialize with friends and family in an outdoor setting.",
+    "time_of_day": ["afternoon", "evening"],
+    "location_type": ["urban / city", "countryside / rural", "beach"]
+  }
+]
+}

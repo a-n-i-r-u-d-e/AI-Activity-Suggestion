@@ -1,0 +1,305 @@
+/* Reset & basics */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f3f4f6;
+  margin: 0;
+  padding: 20px;
+  color: #1e293b;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: background-color 0.4s ease, color 0.4s ease;
+  animation: fadeIn 0.8s ease;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+h1 {
+  text-align: center;
+  color: #111827;
+  margin-bottom: 12px;
+}
+
+/* Text info */
+#location-coords, #location-name, #weather {
+  text-align: center;
+  font-size: 16px;
+  margin: 6px 0;
+}
+
+/* Detect Button */
+#detect-btn {
+  background-color: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  display: block;
+  margin: 20px auto;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+#detect-btn:hover {
+  background-color: #1e40af;
+  transform: translateY(-2px);
+}
+#detect-btn:disabled {
+  background-color: #a5b4fc;
+  cursor: not-allowed;
+}
+
+/* Scroll sections */
+.scroll-section {
+  margin-top: 30px;
+}
+
+/* Card scrolling */
+.card-container {
+  display: flex;
+  overflow-x: auto;
+  gap: 24px;
+  scroll-snap-type: x mandatory;
+  padding: 16px 0;
+  scrollbar-width: thin;
+  scroll-padding-inline: 16px;
+  -webkit-overflow-scrolling: touch;
+}
+.card-container::-webkit-scrollbar {
+  height: 8px;
+}
+.card-container::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 4px;
+}
+
+/* Card shared */
+.activity-card, .place-card {
+  flex: 0 0 auto;
+  background: #f9fafb;
+  border: 1px solid #d1d5db;
+  border-radius: 16px;
+  padding: 24px;
+  scroll-snap-align: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  height: 360px;
+  width: 280px;
+  animation: fadeInUp 0.5s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.activity-card:hover,
+.place-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.1);
+}
+
+/* Images */
+.activity-card img, .place-card img {
+  width: 100%;
+  border-radius: 14px;
+  margin-bottom: 16px;
+  max-height: 140px;
+  object-fit: cover;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+  transition: transform 0.4s ease;
+}
+.activity-card img:hover,
+.place-card img:hover {
+  transform: scale(1.02);
+}
+
+/* Text inside cards */
+.activity-card h3, .place-card h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  color: #111827;
+}
+.activity-card p, .place-card p {
+  font-size: 14px;
+  color: #4b5563;
+  margin-bottom: 20px;
+  flex-grow: 1;
+}
+
+/* Direction Button */
+.direction-btn {
+  background-color: #10b981;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  align-self: center;
+  cursor: pointer;
+  margin-top: auto;
+  transition: background-color 0.3s ease;
+}
+.direction-btn:hover {
+  background-color: #059669;
+}
+
+/* Section colors */
+#indoor-section h2 { color: #7c3aed; }
+#outdoor-section h2 { color: #16a34a; }
+#places-section h2 { color: #dc2626; }
+
+/* Attribution */
+.attribution {
+  text-align: center;
+  font-size: 0.85em;
+  color: #6b7280;
+  margin-top: 30px;
+}
+.attribution a {
+  color: #2563eb;
+  text-decoration: none;
+}
+.attribution a:hover {
+  text-decoration: underline;
+}
+
+/* Utility */
+.hidden { display: none; }
+.recommendation {
+  text-align: center;
+  font-size: 18px;
+  color: #374151;
+  margin: 12px 0;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2563eb;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.nav-left input {
+  padding: 7px 10px;
+  border-radius: 6px;
+  border: none;
+  width: 180px;
+  max-width: 100%;
+}
+.nav-left button,
+.nav-right button {
+  background-color: #1e40af;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+.nav-left button:hover,
+.nav-right button:hover {
+  background-color: #1c3faa;
+}
+
+/* Dark Mode - More Contrast */
+body.dark {
+  background: #0d1117;
+  color: #e6edf3;
+}
+body.dark .container {
+  background: #161b22;
+  color: #e6edf3;
+}
+body.dark .navbar {
+  background: #21262d;
+  color: #e6edf3;
+}
+body.dark .nav-left input {
+  background: #30363d;
+  color: #e6edf3;
+}
+body.dark .nav-left input::placeholder {
+  color: #9ca3af;
+}
+body.dark .activity-card,
+body.dark .place-card {
+  background: #1f2937;
+  border: 1px solid #374151;
+  color: #e5e7eb;
+}
+body.dark .activity-card h3,
+body.dark .place-card h3 {
+  color: #f3f4f6;
+}
+body.dark .activity-card p,
+body.dark .place-card p {
+  color: #9ca3af;
+}
+body.dark #detect-btn,
+body.dark .nav-left button,
+body.dark .nav-right button {
+  background-color: #bb86fc;
+  color: #121212;
+}
+body.dark #detect-btn:hover,
+body.dark .nav-left button:hover,
+body.dark .nav-right button:hover {
+  background-color: #9a6dff;
+}
+body.dark .direction-btn {
+  background-color: #34d399;
+  color: #000;
+}
+body.dark .direction-btn:hover {
+  background-color: #10b981;
+}
+
+/* Responsive cards layout */
+@media (max-width: 480px) {
+  .card-container {
+    scroll-padding-inline: 16px;
+  }
+}
+@media (min-width: 481px) and (max-width: 768px) {
+  .card-container {
+    scroll-padding-inline: 32px;
+  }
+}
+@media (min-width: 769px) {
+  .card-container {
+    scroll-padding-inline: 64px;
+  }
+}
+.reshuffle-btn {
+  margin: 10px auto;
+  padding: 8px 14px;
+  font-size: 0.9rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #2e89ff;
+  color: white;
+  cursor: pointer;
+  display: block;
+  transition: background-color 0.3s;
+}
+
+.reshuffle-btn:hover {
+  background-color: #1b6edc;
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Weather Activity Suggester</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-left">
+      <input
+        type="text"
+        id="manual-location-input"
+        placeholder="Enter city or coordinates"
+        aria-label="Manual location input"
+      />
+      <button id="manual-location-btn">Use Location</button>
+    </div>
+    <input type="datetime-local" id="datetime-input">
+    <div class="nav-right">
+      <button id="theme-toggle-btn" aria-label="Toggle light/dark theme">🌙 Dark Mode</button>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1>🌦 Weather Activity Suggester</h1>
+    <p id="location-coords"></p>
+    <p id="location-name"></p>
+    <p id="weather"></p>
+    <p id="recommendation" class="recommendation"></p>
+    <button id="detect-btn">📍 Detect & Suggest</button>
+
+    <div id="indoor-section" class="scroll-section hidden">
+      <h2>🏠 Indoor Activities</h2>
+      <div id="indoor-activities" class="card-container"></div>
+      <button id="reshuffle-indoor-btn" class="reshuffle-btn">🔄 Reshuffle Indoor</button>
+    </div>
+
+    <div id="outdoor-section" class="scroll-section hidden">
+      <h2>🌳 Outdoor Activities</h2>
+      <div id="outdoor-activities" class="card-container"></div>
+      <button id="reshuffle-outdoor-btn" class="reshuffle-btn">🔄 Reshuffle Outdoor</button>
+    </div>
+
+    <div id="places-section" class="scroll-section hidden">
+      <h2>📍 Nearby Places</h2>
+      <div id="places" class="card-container"></div>
+    </div>
+
+    <p class="attribution">
+      Photos provided by <a href="https://www.pexels.com" target="_blank" rel="noopener noreferrer">Pexels</a>
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
